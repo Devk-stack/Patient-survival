@@ -1,0 +1,4 @@
+ecog_group,patients,deaths,death_pct,avg_age,avg_weight_loss_lb
+0 Fully active,61,35.0,57.4,61.1,6.0
+1 Restricted,106,76.0,71.7,61.3,10.6
+2+ Limited,46,40.0,87.0,67.2,12.7
