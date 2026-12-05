@@ -1,5 +1,9 @@
 # Patient survival analysis: who needs earlier support?
 
+> **[Open the live dashboard](https://devk-stack.github.io/Patient-survival/dashboard.html)** · [Excel models](excel/) · [Charts](charts/)
+
+![Key chart](charts/01_km_by_ecog.png)
+
 
 ## The answer
 **Performance status is the strongest predictor of survival. Median survival is 428 days for fully active patients versus 201 days for limited patients; each ECOG step raises the hazard of death by 67%.**
@@ -24,9 +28,9 @@ _Interactive dashboard: download `dashboard.html` and open it in any browser (Gi
 - Use performance status at diagnosis to prioritise early supportive and palliative care planning.
 - Track weight loss and age alongside ECOG in risk reviews.
 
-> **[Open the live dashboard](https://devk-stack.github.io/Patient-survival/dashboard.html)** · [Excel models](excel/) · [Charts](charts/)
 
-![Key chart](charts/01_km_by_ecog.png)
+
+
 - Validate on a larger, current cohort before changing practice.
 
 > **Data note:** Historical trial cohort of 228 patients; associations, not causal effects. Proportional-hazards assumption not formally tested here. Not clinical guidance.
