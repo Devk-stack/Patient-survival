@@ -4,7 +4,6 @@
 
 ![Key chart](charts/01_km_by_ecog.png)
 
-
 ## The answer
 **Performance status is the strongest predictor of survival. Median survival is 428 days for fully active patients versus 201 days for limited patients; each ECOG step raises the hazard of death by 67%.**
 
@@ -16,7 +15,7 @@
 
 ![03 death share](charts/03_death_share.png)
 
-_Interactive dashboard: download `dashboard.html` and open it in any browser (GitHub shows HTML files as code, not as a page)._
+*Interactive dashboard: [open it live](https://devk-stack.github.io/Patient-survival/dashboard.html) (also in the repo as `dashboard.html`).*
 
 ## What we found
 1. **Overall median survival is 337 days** in 213 patients (151 deaths; the rest are censored).
@@ -27,9 +26,6 @@ _Interactive dashboard: download `dashboard.html` and open it in any browser (Gi
 ## What we recommend
 - Use performance status at diagnosis to prioritise early supportive and palliative care planning.
 - Track weight loss and age alongside ECOG in risk reviews.
-
-
-
 
 - Validate on a larger, current cohort before changing practice.
 
